@@ -1,0 +1,15 @@
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\bin\Debug\net8.0\Practice Program - C#.exe
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\bin\Debug\net8.0\Practice Program - C#.deps.json
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\bin\Debug\net8.0\Practice Program - C#.runtimeconfig.json
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\bin\Debug\net8.0\Practice Program - C#.dll
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\bin\Debug\net8.0\Practice Program - C#.pdb
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.AssemblyInfoInputs.cache
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.AssemblyInfo.cs
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.csproj.CoreCompileInputs.cache
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.sourcelink.json
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.dll
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\refint\Practice Program - C#.dll
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.pdb
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\Practice Program - C#.genruntimeconfig.cache
+Z:\C# Lab Activity\Banking Application Questions\Practice Program - C#\obj\Debug\net8.0\ref\Practice Program - C#.dll

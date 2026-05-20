@@ -4,8 +4,15 @@ namespace Bankaccount
 {
     public class program
     {
+        
+
         static void Main(string[] args)
         {
+            Console.WriteLine("BANK OF CEYLON");
+            Console.WriteLine("--------------");
+            Console.WriteLine("Welcome To BOC");
+            Console.WriteLine("--------------");
+            
             bankaccount account = new bankaccount();
 
             account.accountholder = "Hapinayan";
@@ -86,21 +93,10 @@ namespace Bankaccount
 
     }
 }
+
+
+
 /*
-
-static void welcomeMessage()
-{
-   Console.WriteLine("BANK OF CEYLON");
-   Console.WriteLine("--------------");
-   Console.WriteLine("Welcome To BOC");
-   Console.WriteLine("--------------");
-}
-
-
-
-
-
-
 
   Console.WriteLine("Account Holder Name: " + AccName);
   Console.WriteLine("Account Number: " + AccNumber);

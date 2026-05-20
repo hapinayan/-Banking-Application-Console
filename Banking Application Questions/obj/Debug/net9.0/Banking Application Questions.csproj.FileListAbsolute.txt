@@ -12,3 +12,4 @@ Z:\C# Lab Activity\Banking Application Questions\Banking Application Questions\o
 Z:\C# Lab Activity\Banking Application Questions\Banking Application Questions\obj\Debug\net9.0\Banking Application Questions.pdb
 Z:\C# Lab Activity\Banking Application Questions\Banking Application Questions\obj\Debug\net9.0\Banking Application Questions.genruntimeconfig.cache
 Z:\C# Lab Activity\Banking Application Questions\Banking Application Questions\obj\Debug\net9.0\ref\Banking Application Questions.dll
+Z:\C# Lab Activity\Banking Application Questions\Banking Application Questions\obj\Debug\net9.0\Banking Application Questions.sourcelink.json
